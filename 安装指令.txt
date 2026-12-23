@@ -1,0 +1,6 @@
+请从 GitHub 安装「医药策划访谈1.0」Skill。
+仓库 https://github.com/youngerweb2026/pharma-content-interview-v1
+分支 main
+目录 skills/pharma-content-interview-v1
+
+识别当前系统和本助手支持的用户级 Skills 目录，优先用原生安装器，必要时用 Git 或 ZIP 安装完整目录，保留 SKILL.md、agents 和 references。已有同名版本时先比较，相同则保留，不同则备份后更新。安装后核对文件和识别状态，告诉我调用方法及是否需要重新加载。若不支持自定义 Skill，请如实说明。只安装，不启动访谈。
